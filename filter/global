@@ -12,71 +12,71 @@
 # 如需添加更多网站，复制上方任意一行，替换“域名”和“你的策略名”即可
 
 # > github
-domain,github.global.ssl.fastly.net
-domain,github.blog
-domain,github.com
-domain,github.io
-domain,githubassets.com
-domain,raw.githubusercontent.com
-domain,release-assets.githubusercontent.com
+domain,github.global.ssl.fastly.net,proxy
+domain,github.blog,proxy
+domain,github.com,proxy
+domain,github.io,proxy
+domain,githubassets.com,proxy
+domain,raw.githubusercontent.com,proxy
+domain,release-assets.githubusercontent.com,proxy
 
 # > google
-domain,translate.google.com
-domain-suffix,translate.goog
-domain-keyword,google.com
+domain,translate.google.com,proxy
+domain-suffix,translate.goog,proxy
+domain-keyword,google.com,proxy
 
 # > youtubemusic
-user-agent,com.google.ios.youtubemusic*
-user-agent,youtubemusic*
+user-agent,com.google.ios.youtubemusic*,proxy
+user-agent,youtubemusic*,proxy
 
 # > youtube
-user-agent,com.google.ios.youtube*
-user-agent,youtube*
-domain-suffix,googlevideo.com
-domain-suffix,withyoutube.com
-domain-suffix,youtu.be
-domain-suffix,youtube.com
-domain-suffix,youtubeeducation.com
-domain-suffix,youtubegaming.com
-domain-suffix,youtubekids.com
-domain-suffix,youtube-nocookie.com
-domain-suffix,yt.be
-domain-suffix,ytimg.com
-domain,youtubei.googleapis.com
-domain,yt3.ggpht.com
+user-agent,com.google.ios.youtube*,proxy
+user-agent,youtube*,proxy
+domain-suffix,googlevideo.com,proxy
+domain-suffix,withyoutube.com,proxy
+domain-suffix,youtu.be,proxy
+domain-suffix,youtube.com,proxy
+domain-suffix,youtubeeducation.com,proxy
+domain-suffix,youtubegaming.com,proxy
+domain-suffix,youtubekids.com,proxy
+domain-suffix,youtube-nocookie.com,proxy
+domain-suffix,yt.be,proxy
+domain-suffix,ytimg.com,proxy
+domain,youtubei.googleapis.com,proxy
+domain,yt3.ggpht.com,proxy
 
 # > telegram
-domain-suffix,legra.ph
-domain-suffix,t.me
-domain-suffix,tdesktop.com
-domain-suffix,telegra.ph
-domain-suffix,telegram.me
-domain-suffix,telegram.org
-domain-suffix,telesco.pe
-IP-CIDR,91.108.4.0/22
-IP-CIDR,91.108.8.0/22
-IP-CIDR,91.108.12.0/22
-IP-CIDR,91.108.16.0/22
-IP-CIDR,91.108.20.0/22
-IP-CIDR,91.108.56.0/22
-IP-CIDR,91.105.192.0/23
-IP-CIDR,149.154.160.0/20
-IP-CIDR,185.76.151.0/24
-IP6-CIDR,2001:b28:f23d::/48
-IP6-CIDR,2001:b28:f23f::/48
-IP6-CIDR,2001:67c:4e8::/48
-IP6-CIDR,2001:b28:f23c::/48
-IP6-CIDR,2a0a:f280::/32
+domain-suffix,legra.ph,proxy
+domain-suffix,t.me,proxy
+domain-suffix,tdesktop.com,proxy
+domain-suffix,telegra.ph,proxy
+domain-suffix,telegram.me,proxy
+domain-suffix,telegram.org,proxy
+domain-suffix,telesco.pe,proxy
+IP-CIDR,91.108.4.0/22,proxy
+IP-CIDR,91.108.8.0/22,proxy
+IP-CIDR,91.108.12.0/22,proxy
+IP-CIDR,91.108.16.0/22,proxy
+IP-CIDR,91.108.20.0/22,proxy
+IP-CIDR,91.108.56.0/22,proxy
+IP-CIDR,91.105.192.0/23,proxy
+IP-CIDR,149.154.160.0/20,proxy
+IP-CIDR,185.76.151.0/24,proxy
+IP6-CIDR,2001:b28:f23d::/48,proxy
+IP6-CIDR,2001:b28:f23f::/48,proxy
+IP6-CIDR,2001:67c:4e8::/48,proxy
+IP6-CIDR,2001:b28:f23c::/48,proxy
+IP6-CIDR,2a0a:f280::/32,proxy
 
 # > live
-domain,tv.iill.top
+domain,tv.iill.top,proxy
 
 # > url
-domain-suffix,greasyfork.org
-domain,yfamilys.com
+domain-suffix,greasyfork.org,proxy
+domain,yfamilys.com,proxy
 
 # > vpn
-domain,mojie.net
-domain,mojie.me
-domain,yyds.emogood.top
-domain,yyds.emovpn.top
+domain,mojie.net,proxy
+domain,mojie.me,proxy
+domain,yyds.emogood.top,proxy
+domain,yyds.emovpn.top,proxy
